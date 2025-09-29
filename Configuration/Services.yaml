@@ -4,6 +4,11 @@ services:
     autoconfigure: true
     public: false
 
+  GeorgRinger\NewsFilter\:
+    resource: '../Classes/*'
+    exclude:
+      - '../Classes/Domain/Model/*'
+
   GeorgRinger\NewsFilter\Hooks\EnrichDemandObject:
     public: true
 
